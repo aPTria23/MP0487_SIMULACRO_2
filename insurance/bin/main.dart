@@ -2,7 +2,7 @@ import 'dart:io'; // Required to capture user keyboard input via stdin
 import 'package:insurance/src/internal.dart';
 import 'package:insurance/src/constants.dart';
 
-void main() {
+void main() { 
   // Initialize insurance data collections
   List<Policy> policies = [
     Policy(
